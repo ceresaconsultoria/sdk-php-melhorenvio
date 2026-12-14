@@ -10,3 +10,4 @@ composer.lock
 # IDEs
 /.vscode
 /.idea
+/nbproject/private/
