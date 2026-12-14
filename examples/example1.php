@@ -17,5 +17,10 @@ if (!empty($code['c'])) {
     die;
 }
 
-$provider->setScopes('shipping-calculate');
+$provider->setEnvironment('sandbox');
+
+$provider
+   ->rewriteState('asdasdasdasd')
+   ->setScopes('shipping-calculate');
+
 var_dump($provider->getAuthorizationUrl());

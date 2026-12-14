@@ -27,4 +27,9 @@ class OAuth2 extends AuthO2Auth implements OAuth2Interface
         }
         return $tokens;
     }
+    
+    public function rewriteState(string $state){
+        $_SESSION['me::auth::state'] = $state;
+        return $this;
+    }
 }
