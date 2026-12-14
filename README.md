@@ -32,7 +32,7 @@ Agora ficou mais fácil ter o serviço do Melhor Envio no seu projeto de e-comme
 Você pode instalar o pacote via composer, rodando o seguinte comando:
 
 ```bash
-composer require melhorenvio/melhor-envio-sdk-php
+composer require ceresaconsultoria/sdk-php-melhorenvio
 ```
 
 ## Configuração inicial

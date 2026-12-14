@@ -1,5 +1,8 @@
 {
     "name": "ceresaconsultoria/sdk-php-melhorenvio",
+    "description": "SDK PHP das Apis da Melhor Envio",
+    "keywords": ["api", "library", "psr-4", "melhorenvio", "sdk"],
+    "homepage": "https://github.com/ceresaconsultoria/sdk-php-melhorenvio",
     "type": "library",
     "license": "MIT",
     "autoload": {
@@ -32,5 +35,7 @@
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true
         }
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
